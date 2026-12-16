@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Muhammad Manan · Product Designer</title>
+<meta name="description" content="Muhammad Manan is a product designer for B2B SaaS, web and mobile apps. Case studies: VA Claims Made Easy, Hudo, Provelopers, Edkasa and more.">
+<meta property="og:title" content="Muhammad Manan · Product Designer">
+<meta property="og:description" content="Product designer for B2B SaaS, web and mobile apps. 11 case studies.">
+<meta property="og:image" content="assets/work/hudo/1.webp">
+<meta name="theme-color" content="#FDFCFC">
+<link rel="icon" type="image/png" href="assets/img/favicon.png">
+<link rel="preload" href="assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip" href="#contents">Skip to contents</a>
+
+<header class="nav" id="nav">
+  <div class="nav-in">
+    <a class="logo" href="#top" aria-label="Muhammad Manan, home">Muhammad Manan</a>
+    <nav class="links" aria-label="Primary">
+      <a href="#about" data-nav="about">About</a>
+      <a href="#contents" data-nav="contents">Contents</a>
+      <a href="#work" data-nav="work">Work</a>
+      <a href="#experience" data-nav="experience">Resume</a>
+    </nav>
+    <div class="nav-cta">
+      <a class="btn btn-black" href="#contact">Contact</a>
+      <button class="menu-btn" id="menuBtn" type="button" aria-label="Open menu" aria-expanded="false"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M4 8h16M4 16h16"/></svg></button>
+    </div>
+  </div>
+</header>
+
+<main id="top" class="frame">
+  <!-- 00 · Cover -->
+  <section class="cover" aria-labelledby="coverTitle">
+    <div class="cover-meta">
+      <span>Product Design Portfolio</span>
+      <span class="status"><span class="dot" aria-hidden="true"></span><span id="heroStatus"></span></span>
+      <span>Lahore, Pakistan</span>
+    </div>
+    <h1 id="coverTitle" class="cover-title" data-spec="Inter Display 300 · 172/0.86 · −5%">
+      <span class="sel-tag">UI/UX<i class="h tl"></i><i class="h tr"></i><i class="h bl"></i><i class="h br"></i></span>
+      Portfolio <span class="year">2026</span>
+      <span class="name-cursor" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24"><path d="M4 3l7 18 2.5-7.5L21 11z" fill="currentColor" stroke="#fff" stroke-width="1.5" stroke-linejoin="round"/></svg><b>Muhammad Manan</b></span>
+    </h1>
+    <div class="cover-foot">
+      <p class="cover-role">Product designer for SaaS, web and mobile apps</p>
+      <div class="actions">
+        <a class="btn btn-black" href="#contents">View contents</a>
+        <a class="btn btn-white" href="assets/docs/Muhammad-Manan-Resume.pdf" target="_blank" rel="noopener">Resume</a>
+      </div>
+    </div>
+
+    <div class="showcase" id="showcase" data-spec="Panel · #F5F3F1 · r 20">
+      <div class="tabs" role="tablist" aria-label="Featured projects" id="tabs"></div>
+      <div class="stage" id="stage" aria-live="polite"></div>
+      <div class="stage-foot">
+        <div class="chips" id="stageTags"></div>
+        <button class="btn btn-black" type="button" id="stageOpen">Read case study</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- 01 · Hello -->
+  <section id="about" class="sec hello" aria-labelledby="helloTitle">
+    <div class="hello-grid">
+      <figure class="portrait" data-spec="Frame · 4:5">
+        <img src="assets/img/profile.webp" alt="Portrait of Muhammad Manan" width="300" height="300" loading="lazy">
+        <i class="h tl"></i><i class="h tr"></i><i class="h bl"></i><i class="h br"></i>
+        <figcaption>manan.png</figcaption>
+      </figure>
+      <div>
+        <p class="eyebrow">Hello, I am</p>
+        <h2 id="helloTitle" class="big-name">Muhammad Manan</h2>
+        <div class="hello-copy" id="aboutCopy"></div>
+        <ul class="contact-line" id="contactLine"></ul>
+      </div>
+    </div>
+    <dl class="stats" id="stats"></dl>
+  </section>
+
+  <!-- 02 · Contents -->
+  <section id="contents" class="sec" aria-labelledby="contentsTitle">
+    <div class="sec-head">
+      <div>
+        <p class="eyebrow">Contents</p>
+        <h2 id="contentsTitle" class="h-xl">Let's dive in</h2>
+      </div>
+      <div class="filters" id="filters" role="tablist" aria-label="Filter projects"></div>
+    </div>
+    <ol class="index" id="list"></ol>
+  </section>
+
+  <!-- 03 · Selected work -->
+  <section id="work" class="sec" aria-labelledby="workTitle">
+    <div class="sec-head">
+      <div>
+        <p class="eyebrow">Selected work</p>
+        <h2 id="workTitle" class="h2" data-spec="Inter Display 300 · 32/36">Case studies from shipped products</h2>
+      </div>
+      <p class="sec-copy">Healthcare SaaS, a social app on the App Store, a tech agency website and an ed-tech app. Each one designed from research to developer handoff.</p>
+    </div>
+    <div class="cards" id="cards"></div>
+  </section>
+
+  <!-- 04 · What I do -->
+  <section class="sec" aria-labelledby="doTitle">
+    <div class="sec-head">
+      <div>
+        <p class="eyebrow">What I do</p>
+        <h2 id="doTitle" class="h2">From the first sketch to the final Figma handoff</h2>
+      </div>
+      <p class="sec-copy">I work across product UI, websites, design systems and brand identity, using AI tools to move faster without cutting corners.</p>
+    </div>
+    <ul class="words" id="words"></ul>
+    <div class="services" id="services"></div>
+    <ul class="tools" id="tools"></ul>
+  </section>
+
+  <!-- 05 · Resume -->
+  <section id="experience" class="sec" aria-labelledby="xpTitle">
+    <div class="sec-head">
+      <div>
+        <p class="eyebrow">Resume</p>
+        <h2 id="xpTitle" class="h2">Experience, education and achievements</h2>
+      </div>
+      <div class="sec-copy"><a class="btn btn-white" href="assets/docs/Muhammad-Manan-Resume.pdf" target="_blank" rel="noopener">Download resume PDF</a></div>
+    </div>
+    <div class="resume" id="xp"></div>
+  </section>
+
+  <!-- 06 · Recommendations -->
+  <section id="words-sec" class="sec" aria-labelledby="wordsTitle">
+    <div class="sec-head">
+      <div>
+        <p class="eyebrow">Recommendations</p>
+        <h2 id="wordsTitle" class="h2">What people I've worked with say</h2>
+      </div>
+      <p class="sec-copy">From LinkedIn recommendations by founders, engineers and team leads.</p>
+    </div>
+    <div class="quotes" id="quotes"></div>
+  </section>
+
+  <!-- 07 · Contact -->
+  <section id="contact" class="sec contact" aria-labelledby="contactTitle">
+    <div class="cta-panel">
+      <div>
+        <p class="eyebrow">Contact</p>
+        <h2 id="contactTitle" class="h-xl">Let's work together</h2>
+        <p class="sec-copy" id="contactCopy"></p>
+      </div>
+      <div class="actions">
+        <a class="btn btn-black" id="mailBtn" href="#">Email me</a>
+        <button class="btn btn-white copy-email" type="button">Copy email</button>
+      </div>
+    </div>
+  </section>
+
+  <footer class="foot">
+    <div class="foot-cols" id="footCols"></div>
+    <div class="foot-base">
+      <span>© <span id="year"></span> Muhammad Manan · Portfolio 2026</span>
+      <button class="inspect-btn" id="inspectBtn" type="button" aria-pressed="false">Inspect type specs <kbd>I</kbd></button>
+    </div>
+  </footer>
+</main>
+
+<div class="hover-preview" id="hoverPreview" aria-hidden="true"><img alt=""></div>
+
+<div class="case" id="case" role="dialog" aria-modal="true" aria-labelledby="caseTitle" hidden>
+  <div class="case-bar">
+    <button class="btn btn-white" type="button" data-close-case>
+      <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 18l-6-6 6-6"/></svg>All work</button>
+    <span class="case-path" id="casePath"></span>
+  </div>
+  <div class="case-body" id="caseBody"></div>
+</div>
+
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image viewer" hidden>
+  <button class="lb-btn lb-close" type="button" aria-label="Close"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+  <button class="lb-btn lb-prev" type="button" aria-label="Previous image"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M15 18l-6-6 6-6"/></svg></button>
+  <img alt="">
+  <button class="lb-btn lb-next" type="button" aria-label="Next image"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M9 6l6 6-6 6"/></svg></button>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="js/data.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
