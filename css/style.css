@@ -478,3 +478,68 @@ body.inspect .guides{opacity:1}
 .cs-cover.plate{padding:0;overflow:hidden;border:0}
 .cs-cover.plate img{width:100%;max-height:none;height:auto;border-radius:0;box-shadow:none}
 .stage-media img[src*="/cover.webp"]{border-radius:var(--r-tab)}
+
+/* ═════════ Creative layer (js/play.js) ═════════ */
+:root{--dot:rgba(0,0,0,.13);--ambient:transparent}
+
+/* dark mode tokens */
+html.dark{color-scheme:dark;--bg:#0E0E0F;--panel:#18181A;--panel-2:#202023;--white:#1C1C1F;--text:#F4F3F1;--text-2:#B4B2AE;--muted:#7D7B78;--line:#2A2A2D;--line-2:#3A3A3E;--ring:rgba(255,255,255,.14);--dot:rgba(255,255,255,.12);--select:#6C83FF}
+html.dark ::selection{background:#2B3266}
+html.dark .btn-black{background:#F4F3F1;color:#0E0E0F}
+html.dark .btn-black::before{background:#D9D7D3}
+html.dark .btn-black:hover{background:#F4F3F1}
+html.dark .filters button[aria-selected="true"]{background:#F4F3F1;color:#0E0E0F}
+html.dark .progress{background:var(--text)}
+html.dark .cover-title .year{color:#4A4946}
+html.dark .tools img{filter:brightness(0) invert(1)}
+html.dark .ask{background:rgba(14,14,15,.6)}
+html.dark .lightbox{background:rgba(14,14,15,.96)}
+html.dark .cursor span{background:#F4F3F1;color:#0E0E0F}
+html.dark .index{border-top-color:var(--text)}
+html.dark .resume{border-top-color:var(--text)}
+html.dark .sel-tag,html.dark .portrait .h,html.dark .sel-tag .h{background:var(--bg)}
+html.dark .toast{background:#F4F3F1;color:#0E0E0F}
+html.dark .tab[aria-selected="true"]{box-shadow:0 0 0 1px rgba(255,255,255,.08)}
+html.dark .card:not(.dark){color:#0E0E0F}
+html.dark .card:not(.dark) .card-meta span,html.dark .card:not(.dark) .card-meta time{color:#5C5B59}
+html.dark .quote .who img{filter:none}
+html.vt::view-transition-old(root),html.vt::view-transition-new(root){animation:none;mix-blend-mode:normal}
+body{transition:background-color 900ms var(--ease),color 300ms var(--ease)}
+
+/* theme toggle */
+.theme-btn{display:grid;place-items:center;width:36px;height:36px;border-radius:50%;background:var(--white);box-shadow:0 0 0 1px var(--ring);color:var(--text-2);transition:color var(--fast) var(--ease),transform 500ms var(--spring)}
+.theme-btn:hover{color:var(--text);transform:rotate(-18deg)}
+.theme-btn .i-sun{display:none}
+html.dark .theme-btn .i-sun{display:block}
+html.dark .theme-btn .i-moon{display:none}
+
+/* page colour follows the project in view */
+body.tinted{background-color:color-mix(in srgb,var(--ambient) 9%,var(--bg))}
+html.dark body.tinted{background-color:color-mix(in srgb,var(--ambient) 22%,var(--bg))}
+.entry:hover,.entry:focus-visible{background:color-mix(in srgb,var(--row,transparent) 9%,var(--panel))}
+.entry::before{content:"";position:absolute;left:0;top:20%;bottom:20%;width:3px;border-radius:2px;background:var(--row);transform:scaleY(0);transition:transform 500ms var(--spring)}
+.entry:hover::before{transform:scaleY(1)}
+
+/* variable-weight hero letters */
+.cover-title .ch{display:inline-block;font-weight:300}
+
+/* dot grid behind the cover */
+.cover{position:relative;isolation:isolate}
+.dotgrid{position:absolute;left:0;top:0;z-index:-1;pointer-events:none;-webkit-mask-image:linear-gradient(#000 55%,transparent);mask-image:linear-gradient(#000 55%,transparent)}
+
+/* draggable stickers */
+.stickers{position:absolute;inset:0;z-index:4}
+.sticker{position:absolute;display:inline-flex;align-items:center;height:36px;padding:0 14px;border-radius:var(--r-btn);font-size:13px;line-height:16px;font-weight:500;letter-spacing:0;white-space:nowrap;cursor:grab;user-select:none;touch-action:none;rotate:calc(var(--r) + var(--tilt,0deg));box-shadow:0 1px 0 rgba(0,0,0,.08),0 10px 24px -10px rgba(0,0,0,.35);transition:rotate 400ms var(--spring),scale 300ms var(--spring),box-shadow 300ms var(--ease)}
+.sticker:hover{scale:1.05}
+.sticker.held{cursor:grabbing;scale:1.1;box-shadow:0 1px 0 rgba(0,0,0,.08),0 24px 40px -12px rgba(0,0,0,.45);transition:rotate 120ms linear,scale 300ms var(--spring)}
+.s-blue{background:var(--select);color:#fff}
+.s-yellow{background:#FFD23F;color:#1A1600}
+.s-green{background:#1F9D55;color:#fff}
+.s-ink{background:#0E0E0F;color:#fff}
+html.dark .s-ink{background:#F4F3F1;color:#0E0E0F}
+.drag-hint{position:absolute;right:-4px;bottom:-40px;font-style:normal;font-size:12px;line-height:16px;color:var(--select);transition:opacity 400ms var(--ease)}
+.stickers.used .drag-hint{opacity:0}
+@media (max-width:640px){.sticker{height:32px;font-size:12px;padding:0 12px}}
+@media (prefers-reduced-motion:reduce){.sticker,.theme-btn,body{transition:none}}
+html.dark .btn-white{color:var(--text)}
+html.dark .tab i{box-shadow:0 0 0 1px var(--line-2)}
