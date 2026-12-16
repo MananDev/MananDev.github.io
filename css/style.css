@@ -543,3 +543,83 @@ html.dark .s-ink{background:#F4F3F1;color:#0E0E0F}
 @media (prefers-reduced-motion:reduce){.sticker,.theme-btn,body{transition:none}}
 html.dark .btn-white{color:var(--text)}
 html.dark .tab i{box-shadow:0 0 0 1px var(--line-2)}
+
+/* ═════════ Responsive polish ═════════ */
+/* wider canvas on large screens */
+@media (min-width:1440px){:root{--w:1200px}}
+@media (min-width:1800px){:root{--w:1320px}.cover-title{font-size:clamp(64px,12.4vw,196px)}}
+.logo{white-space:nowrap}
+.m-only{display:none}
+
+/* case study gallery: images never wider than their column */
+.gallery{grid-template-columns:repeat(2,minmax(0,1fr))}
+.gallery button{display:flex;align-items:center;justify-content:center;min-width:0;overflow:hidden}
+.gallery img{min-width:0;width:auto;height:auto;max-width:100%;max-height:100%}
+.cs,.cs-sec > *,.cs-head > *{min-width:0}
+
+/* resume: experience gets the full width when three columns get cramped */
+@media (max-width:1180px) and (min-width:641px){
+  .resume{grid-template-columns:1fr 1fr;gap:40px 48px}
+  .resume > div:nth-child(2){grid-column:1/-1;order:-1}
+}
+
+/* touch devices: Inspect is a keyboard feature */
+@media (hover:none){.inspect-btn{display:none}}
+
+@media (max-width:960px){
+  .links.open .m-only{display:flex}
+  .tabs{display:flex;overflow-x:auto;scrollbar-width:none;scroll-snap-type:x proximity}
+  .tabs::-webkit-scrollbar{display:none}
+  .tab{flex:none;padding:0 16px;white-space:nowrap;scroll-snap-align:start}
+  .hello-grid{grid-template-columns:1fr}
+}
+
+@media (max-width:640px){
+  .nav-in{gap:12px;height:56px}
+  .nav-cta{gap:6px}
+  .nav-cta .btn-black{display:none}
+  .links.open{top:56px}
+  html{scroll-padding-top:68px}
+  .sec{padding-top:80px}
+  .sec-head{margin-bottom:28px}
+  .contact{padding-bottom:80px}
+  .cover-meta{flex-direction:column;gap:4px}
+  .cover-title{margin-top:72px}
+  .showcase{margin-top:40px}
+  .stats div{padding:20px 16px 20px 0}
+  .stats div:nth-child(even){padding-left:16px}
+  .stats dd{font-size:32px;line-height:36px}
+  .filters{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin-inline:calc(var(--pad) * -1);padding:2px var(--pad)}
+  .filters::-webkit-scrollbar{display:none}
+  .filters button{flex:none}
+  .service{min-height:0;flex-direction:row;align-items:flex-start;gap:16px}
+  .service svg{flex:none;margin-top:2px}
+  .r-item .meta{flex-direction:column;gap:0}
+  .card{padding:16px;gap:16px}
+  .card-num b{font-size:32px;line-height:36px}
+  .card-num span{font-size:17px;line-height:24px;text-align:right}
+  .quote{padding:20px}
+  .quote blockquote{font-size:17px;line-height:26px}
+  .foot-cols{gap:28px 20px}
+  .foot-base{flex-direction:column;align-items:flex-start;gap:8px}
+  .cs-meta div{padding:12px 12px 12px 0}
+  .cs-meta div:nth-child(even){padding-left:12px}
+  .cs-sec .lead{font-size:20px;line-height:30px}
+  .cs-next{flex-direction:column;align-items:flex-start;padding:24px}
+  .case-bar{padding:0 var(--pad);height:56px}
+  .case-path{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;min-width:0}
+  .ask{padding-top:72px}
+  .ask-in input{font-size:16px}
+  .ask-foot{display:none}
+  .portrait{max-width:280px;margin-inline:12px auto}
+}
+@media (max-width:360px){
+  :root{--pad:16px}
+  .logo{font-size:16px}
+  .stats dd{font-size:28px;line-height:32px}
+  .sticker{font-size:11px;height:30px;padding:0 10px}
+}
+.sec-head > *{min-width:0}
+.logo{padding:12px 0}
+@media (max-width:640px){#contents .filters{justify-self:stretch}}
+.ask-in svg{flex:none}
