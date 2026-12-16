@@ -106,7 +106,8 @@
   }).join('');
 
   /* ───────── What I do ───────── */
-  $('#words').innerHTML = ['Product design', 'UI/UX', 'Web design', 'Mobile apps', 'Design systems', 'Brand identity', 'Prototyping', 'User research'].map(w => `<li class="reveal">${w}</li>`).join('');
+  const W = ['Product design', 'UI/UX', 'AI-assisted workflows', 'Web design', 'Mobile apps', 'Design systems', 'Brand identity', 'Prototyping', 'User research'];
+  $('#words').innerHTML = [...W, ...W].map((w, i) => `<li${i >= W.length ? ' aria-hidden="true"' : ''}>${w}</li>`).join('');
   const sIcons = [I.layout, I.globe, I.grid, I.pen];
   $('#services').innerHTML = S.services.map((s, i) => `<div class="service reveal">${icon(sIcons[i])}<div><b>${esc(s.title)}</b><p>${esc(s.items.join(', '))}</p></div></div>`).join('');
   $('#tools').innerHTML = S.stack.map(t => `<li><img src="${t.icon}" alt="" width="24" height="24" loading="lazy"><div><b>${esc(t.name)}</b><span>${esc(t.role)}</span></div></li>`).join('');
@@ -192,6 +193,7 @@
     lastFocus?.focus?.({ preventScroll: true });
   }
   $('[data-close-case]').addEventListener('click', () => closeCase());
+  window.__openCase = openCase;
   addEventListener('popstate', () => { const m = location.hash.match(/^#\/work\/([\w-]+)/); m ? openCase(m[1], false) : closeCase(false); });
   $$('.foot a[href^="#/work/"]').forEach(a => a.addEventListener('click', e => { e.preventDefault(); openCase(a.getAttribute('href').split('/').pop()); }));
 
