@@ -216,32 +216,27 @@ window.SITE = {
    "industry": "Healthcare / Legal Tech SaaS",
    "duration": "6 Weeks",
    "year": "2025",
-   "tint": "#E8E6FF",
+   "tint": "#0F2347",
    "cover": {
     "src": "assets/work/va-claims/cover.webp",
-    "w": 1400,
-    "h": 700
+    "w": 1600,
+    "h": 1200
    },
    "images": [
     {
      "src": "assets/work/va-claims/1.webp",
-     "w": 1280,
-     "h": 757
+     "w": 1600,
+     "h": 1200
     },
     {
      "src": "assets/work/va-claims/2.webp",
-     "w": 1141,
-     "h": 826
+     "w": 1600,
+     "h": 1200
     },
     {
      "src": "assets/work/va-claims/3.webp",
-     "w": 1062,
-     "h": 881
-    },
-    {
-     "src": "assets/work/va-claims/4.webp",
-     "w": 888,
-     "h": 759
+     "w": 1600,
+     "h": 1200
     }
    ],
    "problem": "Navigating the Veterans Affairs (VA) claims process is traditionally a complex, overwhelming, and heavily bureaucratic experience for users. The existing processes or prior interfaces suffered from cognitive overload, confusing navigation, and a lack of clear feedback, making it frustrating for veterans trying to secure their rightful benefits.",
@@ -275,7 +270,7 @@ window.SITE = {
    ],
    "links": {
     "live": "https://vaclaimsmadeasy.com/",
-    "figma": "https://www.figma.com/design/6ea9Y1GWTmU5z9Oyz9m8Wy/VA-Claims-App---Manan?node-id=307-525&t=CR3JLc2ar944AaS0-1"
+    "figma": "https://www.figma.com/design/3UuzkOHTzqn94WyJ1SnUvt/VA-Claims-App---Manan--Copy-?node-id=2001-2"
    }
   },
   {
@@ -350,6 +345,106 @@ window.SITE = {
    "links": {}
   },
   {
+   "slug": "hostelbook",
+   "name": "HostelBook",
+   "tagline": "Pitch deck for a hostel operating system",
+   "summary": "A 10-slide investor and customer pitch deck for HostelBook, positioned as the operating system for modern hostels, built by owners for owners.",
+   "tags": [
+    "Pitch Deck",
+    "Presentation Design",
+    "Product Storytelling",
+    "SaaS"
+   ],
+   "industry": "PropTech / Hospitality SaaS",
+   "duration": "10-slide deck",
+   "year": "2026",
+   "tint": "#141414",
+   "problem": "HostelBook needed a deck that could explain a new category quickly: hostel owners in Pakistan run operations on guesswork, paper registers and WhatsApp, and existing hotel software does not fit how local hostels work. The deck had to move from that pain to a credible product, a market and a business model in a few minutes.",
+   "challenges": [
+    {
+     "title": "One clear story",
+     "text": "Turning founder notes on operations, market size, pricing and roadmap into a narrative that flows from the problem to the ask."
+    },
+    {
+     "title": "Data that reads at a glance",
+     "text": "Presenting statistics, market figures and pricing tiers so each slide lands in seconds on a projector or a phone."
+    },
+    {
+     "title": "Show the product",
+     "text": "Making the dashboard and feature set feel real inside a deck, not just described in bullet points."
+    }
+   ],
+   "solutions": [
+    {
+     "title": "Dark, focused visual system",
+     "text": "A near-black canvas with one accent and generous spacing, so numbers and product shots carry each slide."
+    },
+    {
+     "title": "Problem to platform arc",
+     "text": "Slides move from the operational \"black box\", through why current tools fail, to the product, features, market, pricing and the ecosystem vision."
+    },
+    {
+     "title": "Product in context",
+     "text": "Real dashboard UI placed inside the slides to show clarity at a glance for owners."
+    }
+   ],
+   "cover": {
+    "src": "assets/work/hostelbook/cover.webp",
+    "w": 1600,
+    "h": 1200
+   },
+   "images": [
+    {
+     "src": "assets/work/hostelbook/1.webp",
+     "w": 1600,
+     "h": 1200
+    },
+    {
+     "src": "assets/work/hostelbook/2.webp",
+     "w": 1600,
+     "h": 1200
+    },
+    {
+     "src": "assets/work/hostelbook/3.webp",
+     "w": 1600,
+     "h": 1200
+    },
+    {
+     "src": "assets/work/hostelbook/4.webp",
+     "w": 1600,
+     "h": 1200
+    },
+    {
+     "src": "assets/work/hostelbook/5.webp",
+     "w": 1600,
+     "h": 1200
+    },
+    {
+     "src": "assets/work/hostelbook/6.webp",
+     "w": 1600,
+     "h": 1200
+    },
+    {
+     "src": "assets/work/hostelbook/7.webp",
+     "w": 1600,
+     "h": 1200
+    },
+    {
+     "src": "assets/work/hostelbook/8.webp",
+     "w": 1600,
+     "h": 1200
+    },
+    {
+     "src": "assets/work/hostelbook/9.webp",
+     "w": 1600,
+     "h": 1200
+    }
+   ],
+   "links": {
+    "figma": "https://www.figma.com/deck/BEWfdu07q9xa6TUT4uUQ0m"
+   }
+  },
+  {
    "slug": "provelopers",
    "name": "Provelopers",
    "tagline": "Logo + company website revamp",
@@ -363,32 +458,22 @@ window.SITE = {
    "industry": "IT Services / Technology Consulting",
    "duration": "6 Weeks",
    "year": "2025",
-   "tint": "#E3EEFF",
+   "tint": "#160A33",
    "cover": {
     "src": "assets/work/provelopers/cover.webp",
-    "w": 1280,
-    "h": 545
+    "w": 1600,
+    "h": 1200
    },
    "images": [
     {
      "src": "assets/work/provelopers/1.webp",
-     "w": 947,
-     "h": 680
+     "w": 1600,
+     "h": 1200
     },
     {
      "src": "assets/work/provelopers/2.webp",
-     "w": 584,
-     "h": 759
-    },
-    {
-     "src": "assets/work/provelopers/3.webp",
-     "w": 980,
-     "h": 757
-    },
-    {
-     "src": "assets/work/provelopers/4.webp",
-     "w": 1141,
-     "h": 747
+     "w": 1600,
+     "h": 1200
     }
    ],
    "problem": "Provelopers, a highly successful technology consulting organization with over 150+ completed projects, was experiencing friction in generating high-quality inbound leads through their legacy website. As the company expanded its core offerings beyond traditional web and enterprise app development to include cutting-edge AI tools and AI/ML integrations, their existing digital presence failed to communicate this technological evolution. The outdated site lacked an engaging UX, had a fragmented conversion funnel, and did not visually reflect the premium quality of an agency trusted by global clients. They required a modern, highly attractive redesign engineered to act as a 24/7 lead-generation machine while firmly establishing their new authority as pioneers in AI automation and data solutions.",
@@ -420,7 +505,290 @@ window.SITE = {
      "text": "Built a highly visual \"Service Hub\" and portfolio module to showcase their 300+ successful projects and 97% success rate, instantly building credibility and trust with enterprise-level prospects."
     }
    ],
-   "links": {}
+   "links": {
+    "figma": "https://www.figma.com/design/KW1djECyJKHaRIiy1UOxfr/Provelopers-UI---Main--Copy-?node-id=1-4"
+   }
+  },
+  {
+   "slug": "misty-angelique",
+   "name": "Misty Angelique",
+   "tagline": "Personal brand identity kit",
+   "summary": "A personal brand kit for a systems architect and wellness advocate: brand essence, colour palette, typography and an iconography set, presented as a 16:9 brand book.",
+   "tags": [
+    "Brand Identity",
+    "Personal Branding",
+    "Typography",
+    "Iconography"
+   ],
+   "industry": "Personal Brand / Wellness & Consulting",
+   "duration": "Brand kit",
+   "year": "2026",
+   "tint": "#2E1F3F",
+   "problem": "Misty Angelique works across systems architecture, wellness and leadership, and needed one personal brand that could hold all three without feeling corporate or generic. Her message, \"Dreams deserve systems. We build both.\", had to come through in every touchpoint.",
+   "challenges": [
+    {
+     "title": "Three roles, one voice",
+     "text": "Balancing a structured, systems-minded tone with warmth for the wellness side of her work."
+    },
+    {
+     "title": "A usable system",
+     "text": "Defining colours, type and icons clearly enough that she and her team can apply them without a designer."
+    }
+   ],
+   "solutions": [
+    {
+     "title": "Brand essence",
+     "text": "A mission statement and five brand pillars that anchor every visual decision."
+    },
+    {
+     "title": "Warm, grounded palette",
+     "text": "Deep purple and soft neutrals with sage and sand accents, each with a defined role."
+    },
+    {
+     "title": "Type and icon system",
+     "text": "An elegant display serif with a clean sans for body copy, plus a minimal, organic icon set for her programmes."
+    }
+   ],
+   "cover": {
+    "src": "assets/work/misty-angelique/cover.webp",
+    "w": 1600,
+    "h": 1200
+   },
+   "images": [
+    {
+     "src": "assets/work/misty-angelique/1.webp",
+     "w": 1600,
+     "h": 1200
+    },
+    {
+     "src": "assets/work/misty-angelique/2.webp",
+     "w": 1600,
+     "h": 1200
+    },
+    {
+     "src": "assets/work/misty-angelique/3.webp",
+     "w": 1600,
+     "h": 1200
+    },
+    {
+     "src": "assets/work/misty-angelique/4.webp",
+     "w": 1600,
+     "h": 1200
+    }
+   ],
+   "links": {
+    "figma": "https://www.figma.com/design/7aQQtSCKKhaQ6JXXPwQBW1/Misty-Angelique---Brand-Kit--Copy-?node-id=0-1"
+   }
+  },
+  {
+   "slug": "nuraak-gulf",
+   "name": "Nuraak Gulf",
+   "tagline": "Bilingual corporate identity & logo",
+   "summary": "A premium, dual-language brand identity and comprehensive corporate asset suite engineered for a growing enterprise expanding across the Middle East.",
+   "tags": [
+    "Brand Identity",
+    "Logo Design",
+    "Corporate Assets",
+    "Typography"
+   ],
+   "industry": "Corporate Enterprise / Regional Business",
+   "duration": "4 Weeks",
+   "year": "2025",
+   "tint": "#17181B",
+   "cover": {
+    "src": "assets/work/nuraak-gulf/cover.webp",
+    "w": 1600,
+    "h": 1200
+   },
+   "images": [
+    {
+     "src": "assets/work/nuraak-gulf/1.webp",
+     "w": 1600,
+     "h": 1200
+    },
+    {
+     "src": "assets/work/nuraak-gulf/2.webp",
+     "w": 1600,
+     "h": 1200
+    },
+    {
+     "src": "assets/work/nuraak-gulf/3.webp",
+     "w": 1600,
+     "h": 1200
+    },
+    {
+     "src": "assets/work/nuraak-gulf/4.webp",
+     "w": 1600,
+     "h": 1200
+    }
+   ],
+   "problem": "Nuraak Gulf, an ambitious enterprise expanding its footprint across key Middle Eastern markets (Saudi Arabia, Kuwait, Qatar, and Dubai), required a foundational brand identity that projected unshakeable corporate authority and modern innovation. The organization needed a cohesive visual language that bridged its Turkish namesake (\"Nuraak\") with its geographic operational focus (\"Gulf\"). Furthermore, the brand had to communicate simultaneously in Arabic and English, requiring a highly balanced typographic system that could scale flawlessly from digital app icons to massive architectural billboards, while supporting the company's core mission: \"Innovation That Moves You.\"",
+   "challenges": [
+    {
+     "title": "Symbolic Integration",
+     "text": "Merging the letter \"N\" (Nuraak) and \"G\" (Gulf) into a single, mathematically balanced geometric mark that feels modern, stable, and culturally resonant."
+    },
+    {
+     "title": "Bilingual Typographic Harmony",
+     "text": "Creating perfect visual equilibrium between the intricate curves of the Arabic script (نوراك) and the structured, heavy sans-serif English typography across various stacked and horizontal lockups."
+    },
+    {
+     "title": "Omnichannel Scalability",
+     "text": "Engineering a logo system and asset library robust enough to command attention on physical media (VAT-compliant letterheads, business cards, billboards) while remaining crisp on micro-digital touchpoints (favicons, macOS/iOS app docks)."
+    }
+   ],
+   "solutions": [
+    {
+     "title": "",
+     "text": "Crafted a precise, custom-gridded interlocking logo mark where the \"N\" and the \"G\" form a continuous, 3D-styled hexagonal structure, symbolizing regional connectivity and corporate stability."
+    },
+    {
+     "title": "",
+     "text": "Established an authoritative visual palette anchoring the brand in deep Navy Blue (#1D2F47) and metallic Gold (#BB9C4F), complemented by meticulously aligned dual-language typography."
+    },
+    {
+     "title": "",
+     "text": "Delivered a vast, production-ready brand asset package including over 12 business card variations, official regional letterheads, digital app icon sets, and high-fidelity billboard mockups to ensure perfect brand consistency."
+    }
+   ],
+   "links": {
+    "figma": "https://www.figma.com/design/6ch8kJnvJVkEycCPnFy05p/Nuraak-Gulf--Saudia----Main--Copy-?node-id=148-254"
+   }
+  },
+  {
+   "slug": "irc-chat",
+   "name": "IRC Chat",
+   "tagline": "Modern open-source iOS chat client",
+   "summary": "A sleek, modern iOS chat client designed to bring old-school Internet Relay Chat (IRC) protocols into the modern era with intuitive server matching, secure TLS authentication, and real-time log debugging.",
+   "tags": [
+    "Mobile App",
+    "UI/UX",
+    "Dev Tools",
+    "Open Source"
+   ],
+   "industry": "Communications / Developer Utilities",
+   "duration": "2 Weeks",
+   "year": "2026",
+   "tint": "#0B5BD3",
+   "cover": {
+    "src": "assets/work/irc-chat/cover.webp",
+    "w": 1600,
+    "h": 1200
+   },
+   "images": [
+    {
+     "src": "assets/work/irc-chat/1.webp",
+     "w": 1600,
+     "h": 1200
+    },
+    {
+     "src": "assets/work/irc-chat/2.webp",
+     "w": 1600,
+     "h": 1200
+    },
+    {
+     "src": "assets/work/irc-chat/3.webp",
+     "w": 1600,
+     "h": 1200
+    }
+   ],
+   "problem": "Internet Relay Chat (IRC) remains a core backbone for open-source developers and classic tech communities, but navigating these servers on a mobile device is historically a nightmare. Existing clients rely on ancient desktop ports with text-dense command prompts, clunky input schemes, and zero support for modern mobile conventions like direct message tabs or swipe-to-switch groups. This visual and operational friction makes it incredibly difficult for engineers to monitor live project channels or seamlessly coordinate deployments away from their main workstations.",
+   "challenges": [
+    {
+     "title": "Protocol Simplification",
+     "text": "Condensing an advanced, command-driven desktop terminal interface into a fluid mobile layout that doesn't overwhelm casual users."
+    },
+    {
+     "title": "Server Configuration Overhead",
+     "text": "Streamlining the highly detailed task of defining custom networks, setting ports, and executing security protocols (TLS) for secure connectivity."
+    },
+    {
+     "title": "Advanced Logging Accessibility",
+     "text": "Giving power users an unobstructed way to track server raw console logs and connection handshake info on tight mobile viewports without sacrificing standard chat real estate."
+    }
+   ],
+   "solutions": [
+    {
+     "title": "Modern Chat UI Layer",
+     "text": "Built a beautiful, contemporary interface complete with inline multimedia previews, live typing indicators, and distinct filter pillars separating primary direct messages from network channels."
+    },
+    {
+     "title": "Frictionless Network Connection",
+     "text": "Developed a clear onboarding flow with clean input grouping for quick server names, custom port assignments, automatic username syncs, and simple secure TLS toggle switches."
+    },
+    {
+     "title": "Native Debug Mode Console",
+     "text": "Designed a responsive system log sheet directly into the account settings, displaying real-time connection hooks, handshakes, and raw text logs in a highly scannable, monospaced font."
+    }
+   ],
+   "links": {
+    "figma": "https://www.figma.com/design/DzXaiUpRahuUy4ufA26nlr/IRC-IOS-Mobile-App---Main--Copy-?node-id=0-1"
+   }
+  },
+  {
+   "slug": "firmly-ai",
+   "name": "Firmly AI",
+   "tagline": "Employee diagnostic & wellbeing platform",
+   "summary": "A comprehensive employee development web application featuring a diagnostic engine that generates tailored learning paths based on workplace mindsets, engagement, and wellbeing.",
+   "tags": [
+    "Web App",
+    "UI/UX",
+    "HR Tech",
+    "E-Learning"
+   ],
+   "industry": "HR Tech / Corporate E-Learning",
+   "duration": "10 Weeks",
+   "year": "2025",
+   "tint": "#2B2670",
+   "cover": {
+    "src": "assets/work/firmly-ai/cover.webp",
+    "w": 1600,
+    "h": 1200
+   },
+   "images": [
+    {
+     "src": "assets/work/firmly-ai/1.webp",
+     "w": 1600,
+     "h": 1200
+    },
+    {
+     "src": "assets/work/firmly-ai/2.webp",
+     "w": 1600,
+     "h": 1200
+    }
+   ],
+   "problem": "Organizations frequently struggle to provide genuinely personalized professional development for their teams. Generic training modules often fail to address an individual employee's specific wellbeing needs, workplace mindsets, or personal engagement gaps. Human Resources and management teams require a unified digital platform that can accurately assess an employee's current baseline, evaluating factors such as resilience, goal orientation, and passion, and automatically curate targeted learning paths to bridge those specific development gaps without feeling like a forced corporate mandate.",
+   "challenges": [
+    {
+     "title": "Diagnostic Onboarding",
+     "text": "Creating a frictionless initial experience that smoothly transitions users from basic profile setup (department, years employed) directly into a comprehensive 44-question diagnostic test without causing drop-off."
+    },
+    {
+     "title": "Complex Data Visualization",
+     "text": "Designing an intuitive analytics dashboard capable of presenting dense diagnostic data across 12 distinct evaluation areas (including Wellbeing, Achievements, and Mindsets) without overwhelming the learner."
+    },
+    {
+     "title": "Curriculum Architecture",
+     "text": "Structuring a massive library of educational resources into clear \"Tailored\" and \"Organizational\" learning paths so users know exactly what to focus on next."
+    }
+   ],
+   "solutions": [
+    {
+     "title": "",
+     "text": "Engineered a cleanly paced, 10-15 minute diagnostic interface utilizing smooth Likert scale sliders to effortlessly evaluate workplace orientation and mindset."
+    },
+    {
+     "title": "",
+     "text": "Developed a personalized command center featuring an interactive radar chart, aggregate scoring, and clear insight cards highlighting specific metrics where the user is \"Doing great,\" \"On track,\" or \"Needing attention\" (e.g., Resilience vs. Engagement)."
+    },
+    {
+     "title": "",
+     "text": "Designed a highly visual, modular curriculum interface that breaks courses down into digestible elements (Expert Knowledge, Videos, Workbooks, Reflections) while actively tracking user engagement through saved articles and self-reflections."
+    }
+   ],
+   "links": {
+    "figma": "https://www.figma.com/design/Ei0FxCzxzVMWqPALCrsYO6/Firmly-%E2%80%93-Design-by-Manan--Copy-?node-id=851-3597"
+   }
   },
   {
    "slug": "edkasa",
@@ -493,7 +861,7 @@ window.SITE = {
     }
    ],
    "links": {
-    "figma": "https://www.figma.com/design/UdxSTS8u3P8HBd9YwTjflA/Edkasa_Project---Main?node-id=0-1&p=f&t=eoOpcf4wfdcfBayf-0"
+    "figma": "https://www.figma.com/design/UdxSTS8u3P8HBd9YwTjflA/Edkasa_Project---Main?node-id=0-1&p=f"
    }
   },
   {
@@ -568,82 +936,7 @@ window.SITE = {
     }
    ],
    "links": {
-    "figma": "https://www.figma.com/design/R30NfZLFkfg1WIe9NASRz1/Roadtronic-UI--Mobile---Web-?node-id=0-1&p=f&t=P63NVBE90zGMQjWL-0"
-   }
-  },
-  {
-   "slug": "firmly-ai",
-   "name": "Firmly AI",
-   "tagline": "Employee diagnostic & wellbeing platform",
-   "summary": "A comprehensive employee development web application featuring a diagnostic engine that generates tailored learning paths based on workplace mindsets, engagement, and wellbeing.",
-   "tags": [
-    "Web App",
-    "UI/UX",
-    "HR Tech",
-    "E-Learning"
-   ],
-   "industry": "HR Tech / Corporate E-Learning",
-   "duration": "10 Weeks",
-   "year": "2025",
-   "tint": "#F1ECFF",
-   "cover": {
-    "src": "assets/work/firmly-ai/cover.webp",
-    "w": 1280,
-    "h": 545
-   },
-   "images": [
-    {
-     "src": "assets/work/firmly-ai/1.webp",
-     "w": 1152,
-     "h": 691
-    },
-    {
-     "src": "assets/work/firmly-ai/2.webp",
-     "w": 1254,
-     "h": 833
-    },
-    {
-     "src": "assets/work/firmly-ai/3.webp",
-     "w": 1060,
-     "h": 630
-    },
-    {
-     "src": "assets/work/firmly-ai/4.webp",
-     "w": 1106,
-     "h": 676
-    }
-   ],
-   "problem": "Organizations frequently struggle to provide genuinely personalized professional development for their teams. Generic training modules often fail to address an individual employee's specific wellbeing needs, workplace mindsets, or personal engagement gaps. Human Resources and management teams require a unified digital platform that can accurately assess an employee's current baseline, evaluating factors such as resilience, goal orientation, and passion, and automatically curate targeted learning paths to bridge those specific development gaps without feeling like a forced corporate mandate.",
-   "challenges": [
-    {
-     "title": "Diagnostic Onboarding",
-     "text": "Creating a frictionless initial experience that smoothly transitions users from basic profile setup (department, years employed) directly into a comprehensive 44-question diagnostic test without causing drop-off."
-    },
-    {
-     "title": "Complex Data Visualization",
-     "text": "Designing an intuitive analytics dashboard capable of presenting dense diagnostic data across 12 distinct evaluation areas (including Wellbeing, Achievements, and Mindsets) without overwhelming the learner."
-    },
-    {
-     "title": "Curriculum Architecture",
-     "text": "Structuring a massive library of educational resources into clear \"Tailored\" and \"Organizational\" learning paths so users know exactly what to focus on next."
-    }
-   ],
-   "solutions": [
-    {
-     "title": "",
-     "text": "Engineered a cleanly paced, 10-15 minute diagnostic interface utilizing smooth Likert scale sliders to effortlessly evaluate workplace orientation and mindset."
-    },
-    {
-     "title": "",
-     "text": "Developed a personalized command center featuring an interactive radar chart, aggregate scoring, and clear insight cards highlighting specific metrics where the user is \"Doing great,\" \"On track,\" or \"Needing attention\" (e.g., Resilience vs. Engagement)."
-    },
-    {
-     "title": "",
-     "text": "Designed a highly visual, modular curriculum interface that breaks courses down into digestible elements (Expert Knowledge, Videos, Workbooks, Reflections) while actively tracking user engagement through saved articles and self-reflections."
-    }
-   ],
-   "links": {
-    "figma": "https://www.figma.com/design/Ei0FxCzxzVMWqPALCrsYO6/Firmly-%E2%80%93-Design-by-Manan?node-id=781-1383&p=f&t=p3f0S3IrMWsNp5sF-0"
+    "figma": "https://www.figma.com/design/R30NfZLFkfg1WIe9NASRz1/Roadtronic-UI--Mobile---Web-?node-id=0-1&p=f"
    }
   },
   {
@@ -797,151 +1090,55 @@ window.SITE = {
    }
   },
   {
-   "slug": "irc-chat",
-   "name": "IRC Chat",
-   "tagline": "Modern open-source iOS chat client",
-   "summary": "A sleek, modern iOS chat client designed to bring old-school Internet Relay Chat (IRC) protocols into the modern era with intuitive server matching, secure TLS authentication, and real-time log debugging.",
+   "slug": "hkdse-cny",
+   "name": "HKDSE CNY Brochure",
+   "tagline": "Chinese New Year trifold for an exam prep course",
+   "summary": "A bilingual Chinese and English trifold brochure promoting a Chinese New Year special for an HKDSE Biology online course, with referral offer, programme details and pricing.",
    "tags": [
-    "Mobile App",
-    "UI/UX",
-    "Dev Tools",
-    "Open Source"
+    "Print Design",
+    "Brochure",
+    "Bilingual Layout",
+    "Promotion"
    ],
-   "industry": "Communications / Developer Utilities",
-   "duration": "2 Weeks",
+   "industry": "Education / Exam Preparation",
+   "duration": "Trifold brochure",
    "year": "2026",
-   "tint": "#EAF2F7",
-   "cover": {
-    "src": "assets/work/irc-chat/cover.webp",
-    "w": 1280,
-    "h": 545
-   },
-   "images": [
-    {
-     "src": "assets/work/irc-chat/1.webp",
-     "w": 1280,
-     "h": 643
-    },
-    {
-     "src": "assets/work/irc-chat/2.webp",
-     "w": 1280,
-     "h": 739
-    },
-    {
-     "src": "assets/work/irc-chat/3.webp",
-     "w": 1159,
-     "h": 709
-    },
-    {
-     "src": "assets/work/irc-chat/4.webp",
-     "w": 988,
-     "h": 922
-    }
-   ],
-   "problem": "Internet Relay Chat (IRC) remains a core backbone for open-source developers and classic tech communities, but navigating these servers on a mobile device is historically a nightmare. Existing clients rely on ancient desktop ports with text-dense command prompts, clunky input schemes, and zero support for modern mobile conventions like direct message tabs or swipe-to-switch groups. This visual and operational friction makes it incredibly difficult for engineers to monitor live project channels or seamlessly coordinate deployments away from their main workstations.",
+   "tint": "#5E0A0A",
+   "problem": "An HKDSE Biology tutor needed a seasonal promotion for Chinese New Year that would drive WhatsApp sign-ups. The brochure had to feel festive, stay readable in two languages, and fit programme details, a referral bonus and pricing into a trifold.",
    "challenges": [
     {
-     "title": "Protocol Simplification",
-     "text": "Condensing an advanced, command-driven desktop terminal interface into a fluid mobile layout that doesn't overwhelm casual users."
+     "title": "Festive but clear",
+     "text": "Using Chinese New Year red, gold and motifs without burying the course information."
     },
     {
-     "title": "Server Configuration Overhead",
-     "text": "Streamlining the highly detailed task of defining custom networks, setting ports, and executing security protocols (TLS) for secure connectivity."
-    },
-    {
-     "title": "Advanced Logging Accessibility",
-     "text": "Giving power users an unobstructed way to track server raw console logs and connection handshake info on tight mobile viewports without sacrificing standard chat real estate."
+     "title": "Two languages, one layout",
+     "text": "Pairing Traditional Chinese and English copy so neither feels like an afterthought."
     }
    ],
    "solutions": [
     {
-     "title": "Modern Chat UI Layer",
-     "text": "Built a beautiful, contemporary interface complete with inline multimedia previews, live typing indicators, and distinct filter pillars separating primary direct messages from network channels."
+     "title": "Offer-first cover",
+     "text": "The CNY special, referral bonus and a WhatsApp QR code sit on the outside panels to drive sign-ups."
     },
     {
-     "title": "Frictionless Network Connection",
-     "text": "Developed a clear onboarding flow with clean input grouping for quick server names, custom port assignments, automatic username syncs, and simple secure TLS toggle switches."
-    },
-    {
-     "title": "Native Debug Mode Console",
-     "text": "Designed a responsive system log sheet directly into the account settings, displaying real-time connection hooks, handshakes, and raw text logs in a highly scannable, monospaced font."
+     "title": "Scannable inside spread",
+     "text": "Programme highlights, skills and logistics organised into three clear columns with icons and a highlighted price."
     }
    ],
-   "links": {}
-  },
-  {
-   "slug": "nuraak-gulf",
-   "name": "Nuraak Gulf",
-   "tagline": "Bilingual corporate identity & logo",
-   "summary": "A premium, dual-language brand identity and comprehensive corporate asset suite engineered for a growing enterprise expanding across the Middle East.",
-   "tags": [
-    "Brand Identity",
-    "Logo Design",
-    "Corporate Assets",
-    "Typography"
-   ],
-   "industry": "Corporate Enterprise / Regional Business",
-   "duration": "4 Weeks",
-   "year": "2025",
-   "tint": "#EFE8D6",
    "cover": {
-    "src": "assets/work/nuraak-gulf/cover.webp",
-    "w": 1280,
-    "h": 545
+    "src": "assets/work/hkdse-cny/cover.webp",
+    "w": 1600,
+    "h": 1200
    },
    "images": [
     {
-     "src": "assets/work/nuraak-gulf/1.webp",
-     "w": 922,
-     "h": 874
-    },
-    {
-     "src": "assets/work/nuraak-gulf/2.webp",
-     "w": 1280,
-     "h": 596
-    },
-    {
-     "src": "assets/work/nuraak-gulf/3.webp",
-     "w": 1206,
-     "h": 829
-    },
-    {
-     "src": "assets/work/nuraak-gulf/4.webp",
-     "w": 1095,
-     "h": 395
-    }
-   ],
-   "problem": "Nuraak Gulf, an ambitious enterprise expanding its footprint across key Middle Eastern markets (Saudi Arabia, Kuwait, Qatar, and Dubai), required a foundational brand identity that projected unshakeable corporate authority and modern innovation. The organization needed a cohesive visual language that bridged its Turkish namesake (\"Nuraak\") with its geographic operational focus (\"Gulf\"). Furthermore, the brand had to communicate simultaneously in Arabic and English, requiring a highly balanced typographic system that could scale flawlessly from digital app icons to massive architectural billboards, while supporting the company's core mission: \"Innovation That Moves You.\"",
-   "challenges": [
-    {
-     "title": "Symbolic Integration",
-     "text": "Merging the letter \"N\" (Nuraak) and \"G\" (Gulf) into a single, mathematically balanced geometric mark that feels modern, stable, and culturally resonant."
-    },
-    {
-     "title": "Bilingual Typographic Harmony",
-     "text": "Creating perfect visual equilibrium between the intricate curves of the Arabic script (نوراك) and the structured, heavy sans-serif English typography across various stacked and horizontal lockups."
-    },
-    {
-     "title": "Omnichannel Scalability",
-     "text": "Engineering a logo system and asset library robust enough to command attention on physical media (VAT-compliant letterheads, business cards, billboards) while remaining crisp on micro-digital touchpoints (favicons, macOS/iOS app docks)."
-    }
-   ],
-   "solutions": [
-    {
-     "title": "",
-     "text": "Crafted a precise, custom-gridded interlocking logo mark where the \"N\" and the \"G\" form a continuous, 3D-styled hexagonal structure, symbolizing regional connectivity and corporate stability."
-    },
-    {
-     "title": "",
-     "text": "Established an authoritative visual palette anchoring the brand in deep Navy Blue (#1D2F47) and metallic Gold (#BB9C4F), complemented by meticulously aligned dual-language typography."
-    },
-    {
-     "title": "",
-     "text": "Delivered a vast, production-ready brand asset package including over 12 business card variations, official regional letterheads, digital app icon sets, and high-fidelity billboard mockups to ensure perfect brand consistency."
+     "src": "assets/work/hkdse-cny/1.webp",
+     "w": 1600,
+     "h": 1200
     }
    ],
    "links": {
-    "figma": "https://www.figma.com/design/6ch8kJnvJVkEycCPnFy05p/Nuraak-Gulf--Saudia----Main--Copy-?node-id=151-1062&t=sewU5Ut86IiUkZp1-0"
+    "figma": "https://www.figma.com/design/ahNyzTRlhhQKRK1xHpzw6L/HKDSE-CNY-Updated--Copy-?node-id=0-1"
    }
   },
   {
@@ -1016,7 +1213,7 @@ window.SITE = {
     }
    ],
    "links": {
-    "figma": "https://www.figma.com/design/0i3QA6MhePgTx5E99iRwQV/Team-Pursuit---Brand-Kit--Manan-?node-id=0-1&t=Qi3wG2LGEaxpPwxR-0"
+    "figma": "https://www.figma.com/design/X3xgNDcSURVkzEszg4QkeZ/Team-Pursuit---Brand-Kit--Copy-?node-id=0-1"
    }
   }
  ],
