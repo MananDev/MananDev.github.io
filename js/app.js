@@ -20,29 +20,33 @@
 
   // per-project display: best real UI image, tab dot, card tint
   const DISPLAY = {
-    'va-claims': { img: 'cover', dot: '#1F3A8A', kind: 'Healthcare SaaS', contain: true },
+    'va-claims': { img: 'cover', dot: '#C8102E', kind: 'Healthcare SaaS', dark: true, plate: true },
     'hudo': { img: '1', dot: '#7C5CFF', kind: 'Social app', dark: true },
-    'provelopers': { img: '3', dot: '#5B2BD9', kind: 'Agency website' },
+    'hostelbook': { img: 'cover', dot: '#141414', kind: 'Pitch deck', dark: true, plate: true },
+    'provelopers': { img: 'cover', dot: '#7B3FF2', kind: 'Agency website', dark: true, plate: true },
+    'misty-angelique': { img: 'cover', dot: '#6B3FA0', kind: 'Personal brand kit', dark: true, plate: true },
+    'nuraak-gulf': { img: 'cover', dot: '#B08D46', kind: 'Brand identity', dark: true, plate: true },
+    'irc-chat': { img: 'cover', dot: '#1D72F2', kind: 'iOS app', dark: true, plate: true },
+    'firmly-ai': { img: 'cover', dot: '#6D5EF5', kind: 'HR tech web app', dark: true, plate: true },
     'edkasa': { img: 'cover', dot: '#2F80ED', kind: 'EdTech app', contain: true },
     'roadtronic': { img: '3', dot: '#C0392B', kind: 'Fleet dashboard' },
-    'firmly-ai': { img: '2', dot: '#6D5EF5', kind: 'HR tech web app' },
     'painhunting': { img: '1', dot: '#3D9A33', kind: 'Wellness website' },
     'mantaq': { img: 'cover', dot: '#E8590C', kind: 'Brand identity' },
-    'irc-chat': { img: '3', dot: '#1D72F2', kind: 'iOS app' },
-    'nuraak-gulf': { img: 'cover', dot: '#B08D46', kind: 'Brand identity' },
+    'hkdse-cny': { img: 'cover', dot: '#D4A017', kind: 'Print brochure', dark: true, plate: true },
     'team-pursuit': { img: '4', dot: '#D4A017', kind: 'Brand kit' }
   };
   const CATS = {
-    'va-claims': ['Mobile', 'Web app'], 'hudo': ['Mobile'], 'provelopers': ['Website', 'Branding'], 'edkasa': ['Mobile'],
-    'roadtronic': ['Web app', 'Mobile'], 'firmly-ai': ['Web app'], 'painhunting': ['Website'], 'mantaq': ['Branding', 'Website'],
-    'irc-chat': ['Mobile'], 'nuraak-gulf': ['Branding'], 'team-pursuit': ['Branding']
+    'va-claims': ['Mobile', 'Web app'], 'hudo': ['Mobile'], 'hostelbook': ['Pitch deck'], 'provelopers': ['Website', 'Branding'],
+    'misty-angelique': ['Branding'], 'edkasa': ['Mobile'], 'roadtronic': ['Web app', 'Mobile'], 'firmly-ai': ['Web app'],
+    'painhunting': ['Website'], 'mantaq': ['Branding', 'Website'], 'irc-chat': ['Mobile'], 'nuraak-gulf': ['Branding'],
+    'hkdse-cny': ['Print'], 'team-pursuit': ['Branding']
   };
   const shot = p => { const d = DISPLAY[p.slug] || {}; return d.img && d.img !== 'cover' ? p.images[+d.img - 1] : p.cover; };
   const idx = p => S.projects.indexOf(p) + 1;
 
   /* ───────── Cover + showcase tabs ───────── */
   $('#heroStatus').textContent = S.availability;
-  const SHOW = ['hudo', 'provelopers', 'painhunting', 'roadtronic'].map(s => S.projects.find(p => p.slug === s));
+  const SHOW = ['va-claims', 'hostelbook', 'provelopers', 'misty-angelique'].map(s => S.projects.find(p => p.slug === s));
   let cur = 0;
   $('#tabs').innerHTML = SHOW.map((p, i) => `<button class="tab" role="tab" type="button" aria-selected="${!i}" data-i="${i}"><i style="background:${DISPLAY[p.slug].dot}"></i>${esc(p.name)}</button>`).join('');
   $('#stage').innerHTML = `
@@ -76,7 +80,7 @@
   $('#stats').innerHTML = S.stats.map(s => `<div class="reveal"><dt>${esc(s.label)}</dt><dd>${esc(s.num)}</dd></div>`).join('');
 
   /* ───────── Contents index ───────── */
-  const filters = ['All', 'Mobile', 'Web app', 'Website', 'Branding'];
+  const filters = ['All', 'Mobile', 'Web app', 'Website', 'Branding', 'Pitch deck', 'Print'];
   $('#filters').innerHTML = filters.map((f, i) => {
     const n = f === 'All' ? S.projects.length : S.projects.filter(p => (CATS[p.slug] || []).includes(f)).length;
     return `<button role="tab" type="button" aria-selected="${!i}" data-filter="${f}">${f}<span class="n">${n}</span></button>`;
@@ -100,7 +104,7 @@
     const d = DISPLAY[p.slug], im = shot(p);
     return `<article class="card reveal ${d.dark ? 'dark' : ''}" style="--tint:${p.tint}" tabindex="0" role="link" data-case="${p.slug}" aria-label="Read case study: ${esc(p.name)}">
       <div class="card-num"><b>${pad(idx(p))}</b><span>${esc(p.name)}</span></div>
-      <div class="card-media ${d.contain ? 'contain' : ''}"><img src="${im.src}" width="${im.w}" height="${im.h}" alt="${esc(p.name)} screens" loading="lazy"></div>
+      <div class="card-media ${d.contain ? 'contain' : ''} ${d.plate ? 'plate' : ''}"><img src="${im.src}" width="${im.w}" height="${im.h}" alt="${esc(p.name)} screens" loading="lazy"></div>
       <div class="card-meta"><div><b>${esc(p.tagline)}</b><span>${esc(clip(p.summary && p.summary !== p.tagline ? p.summary : p.problem, 110))}</span></div><time>${p.year}</time></div>
     </article>`;
   }).join('');
@@ -159,7 +163,7 @@
         <div><dt>Year</dt><dd>${esc(p.year)}</dd></div>
         <div><dt>Role</dt><dd>Product and UI/UX designer</dd></div>
       </dl>
-      <figure class="cs-cover" style="background:${DISPLAY[p.slug].dark ? '#1B1D22' : p.tint}"><img src="${im.src}" width="${im.w}" height="${im.h}" alt="${esc(p.name)} screens"></figure>
+      <figure class="cs-cover ${DISPLAY[p.slug].plate ? 'plate' : ''}" style="background:${DISPLAY[p.slug].dark ? (p.tint || '#1B1D22') : p.tint}"><img src="${im.src}" width="${im.w}" height="${im.h}" alt="${esc(p.name)} screens"></figure>
       <section class="cs-sec reveal"><h2>The problem</h2><p class="lead">${esc(clip(p.problem, 240))}</p></section>
       ${p.problem.length > 240 ? `<section class="cs-sec reveal"><h2>Context</h2><p>${esc(p.problem)}</p></section>` : ''}
       <section class="cs-sec reveal"><h2>Challenges</h2><ol class="steps">${p.challenges.map((x, k) => `<li><span class="n">${pad(k + 1)}</span><div>${x.title ? `<b>${esc(x.title)}</b>` : ''}<span>${esc(x.text)}</span></div></li>`).join('')}</ol></section>
