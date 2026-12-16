@@ -22,7 +22,7 @@
   const DISPLAY = {
     'va-claims': { img: 'cover', dot: '#C8102E', kind: 'Healthcare SaaS', dark: true, plate: true },
     'hudo': { img: '1', dot: '#7C5CFF', kind: 'Social app', dark: true },
-    'hostelbook': { img: 'cover', dot: '#E9E9E9', kind: 'Pitch deck', dark: true, plate: true },
+    'hostelbook': { img: 'cover', dot: '#141414', kind: 'Pitch deck', dark: true, plate: true },
     'provelopers': { img: 'cover', dot: '#7B3FF2', kind: 'Agency website', dark: true, plate: true },
     'misty-angelique': { img: 'cover', dot: '#6B3FA0', kind: 'Personal brand kit', dark: true, plate: true },
     'nuraak-gulf': { img: 'cover', dot: '#B08D46', kind: 'Brand identity', dark: true, plate: true },
