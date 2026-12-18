@@ -4,7 +4,7 @@ window.SITE = {
  "role": "UI/UX & Visual Designer",
  "roleLong": "UI/UX & Visual Designer",
  "location": "Lahore, Pakistan",
- "availability": "Open to Product Design roles · Remote",
+ "availability": "Open to UI/UX & Visual Design roles · Remote",
  "intro": "I design SaaS, web and mobile products, brands and social media content that feel simple and look sharp, from research and flows to polished UI and developer-ready handoff.",
  "photo": "assets/img/profile.webp",
  "resume": "assets/docs/Muhammad-Manan-Resume.pdf",

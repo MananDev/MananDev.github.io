@@ -40,7 +40,7 @@
   const CATS = {
     'va-claims': ['Mobile', 'Web app'], 'hudo': ['Mobile'], 'xinix-brand': ['Branding', 'Website', 'Social media'], 'leroovi': ['Mobile', 'Web app', 'Website'], 'hostelbook': ['Pitch deck'], 'provelopers': ['Website', 'Branding'],
     'misty-angelique': ['Branding'], 'edkasa': ['Mobile'], 'roadtronic': ['Web app', 'Mobile'], 'firmly-ai': ['Web app'],
-    'painhunting': ['Website'], 'mantaq': ['Branding', 'Website'], 'irc-chat': ['Mobile'], 'nuraak-gulf': ['Branding'],
+    'painhunting': ['Website'], 'mantaq': ['Branding', 'Website', 'Social media'], 'irc-chat': ['Mobile'], 'nuraak-gulf': ['Branding'],
     'hkdse-cny': ['Print'], 'team-pursuit': ['Branding', 'Social media']
   };
   const shot = p => { const d = DISPLAY[p.slug] || {}; return d.img && d.img !== 'cover' ? p.images[+d.img - 1] : p.cover; };
@@ -163,7 +163,7 @@
         <div><dt>Industry</dt><dd>${esc(p.industry)}</dd></div>
         <div><dt>Timeline</dt><dd>${esc(p.duration)}</dd></div>
         <div><dt>Year</dt><dd>${esc(p.year)}</dd></div>
-        <div><dt>Role</dt><dd>Product and UI/UX designer</dd></div>
+        <div><dt>Role</dt><dd>UI/UX & visual designer</dd></div>
       </dl>
       <figure class="cs-cover ${DISPLAY[p.slug].plate ? 'plate' : ''}" style="background:${DISPLAY[p.slug].dark ? (p.tint || '#1B1D22') : p.tint}"><img src="${im.src}" width="${im.w}" height="${im.h}" alt="${esc(p.name)} screens"></figure>
       <section class="cs-sec reveal"><h2>The problem</h2><p class="lead">${esc(clip(p.problem, 240))}</p></section>
