@@ -73,7 +73,7 @@
 
   /* ───────── Hello ───────── */
   const c = S.contact;
-  $('#aboutCopy').innerHTML = `<p>I'm a <strong>product designer</strong> with 5+ years of design experience across B2B SaaS, web and mobile apps, for clients in the US, UK and Pakistan.</p><p>I've shipped apps to the App Store and Google Play, built brand identities and design systems from scratch, and redesigned websites to turn visitors into leads. I care about clarity, including for low-literacy and non-technical users, and I hand off Figma files engineers enjoy.</p>`;
+  $('#aboutCopy').innerHTML = `<p>I'm a <strong>product designer</strong> with 4 years of design experience across B2B SaaS, web and mobile apps, for clients in the US, UK and Pakistan.</p><p>I've shipped apps to the App Store and Google Play, built brand identities and design systems from scratch, and redesigned websites to turn visitors into leads. I care about clarity, including for low-literacy and non-technical users, and I hand off Figma files engineers enjoy.</p>`;
   $('#contactLine').innerHTML = [
     [c.email, 'mailto:' + c.email], ['LinkedIn', c.linkedin], ['Behance', c.behance], [c.phone, 'https://wa.me/' + c.phone.replace(/\D/g, '')]
   ].map(([t, h]) => `<li><a class="btn btn-white" href="${h}" ${h.startsWith('http') ? 'target="_blank" rel="noopener"' : ''}>${esc(t)}</a></li>`).join('');

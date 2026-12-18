@@ -15,10 +15,10 @@ window.SITE = {
   "behance": "https://www.behance.net/its_manan7175",
   "github": "https://github.com/MananDev"
  },
- "about": "I'm a Product Designer with 5+ years of design experience across B2B SaaS, web and mobile apps for clients in the US, UK and Pakistan. I've shipped products to the App Store and Google Play, built brand identities and design systems from scratch, and redesigned websites to turn visitors into leads. I care about clarity: designing for real people, including low-literacy and non-technical users, and handing off Figma files engineers actually enjoy.",
+ "about": "I'm a Product Designer with 4 years of design experience across B2B SaaS, web and mobile apps for clients in the US, UK and Pakistan. I've shipped products to the App Store and Google Play, built brand identities and design systems from scratch, and redesigned websites to turn visitors into leads. I care about clarity: designing for real people, including low-literacy and non-technical users, and handing off Figma files engineers actually enjoy.",
  "stats": [
   {
-   "num": "5+",
+   "num": "4",
    "label": "Years designing"
   },
   {

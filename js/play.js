@@ -53,7 +53,7 @@
   if (hello) {
     const top50 = (S.awards || [])[0];
     const stickers = [
-      { t: '5+ years designing', c: 'blue', x: 6, y: 4, r: -6 },
+      { t: '4 years designing', c: 'blue', x: 6, y: 4, r: -6 },
       { t: top50 ? 'Global Top 50 · Google Solution Challenge' : 'Award-winning', c: 'yellow', x: 2, y: 78, r: 4 },
       { t: 'Shipped to App Store', c: 'green', x: 58, y: 18, r: 7 },
       { t: 'Figma + AI workflow', c: 'ink', x: 52, y: 66, r: -4 }

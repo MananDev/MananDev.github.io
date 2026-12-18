@@ -178,7 +178,7 @@
       go: () => window.__openCase ? window.__openCase(p.slug) : (location.hash = '#/work/' + p.slug)
     }));
     const A = [
-      { type: 'Section', title: 'About me', sub: '5+ years in product design', hay: 'about who bio hello manan designer', go: () => jump('#about') },
+      { type: 'Section', title: 'About me', sub: '4 years in product design', hay: 'about who bio hello manan designer', go: () => jump('#about') },
       { type: 'Section', title: 'Resume and experience', sub: 'Provelopers, Xinix, Mantaq, OneByte', hay: 'resume experience work history jobs career cv education', go: () => jump('#experience') },
       { type: 'Section', title: 'Recommendations', sub: 'What people say', hay: 'recommendations testimonials reviews quotes', go: () => jump('#words-sec') },
       { type: 'Action', title: 'Copy email', sub: S.contact.email, hay: 'email contact hire mail copy', go: () => { navigator.clipboard?.writeText(S.contact.email); close(); } },
