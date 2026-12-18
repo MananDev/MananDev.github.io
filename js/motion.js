@@ -1,4 +1,4 @@
-/* Muhammad Manan · Portfolio 2026 — motion layer.
+/* Muhammad Manan · Portfolio 2027 — motion layer.
    Text reveals, count-ups, pointer-aware cards, magnetic buttons, a contextual cursor,
    scroll progress, and an Ask palette (Cmd/Ctrl + K) that searches the work.
    Everything respects prefers-reduced-motion and only runs pointer effects on fine pointers. */

@@ -1,4 +1,4 @@
-/* Muhammad Manan · Portfolio 2026 — rendering and interactions.
+/* Muhammad Manan · Portfolio 2027 — rendering and interactions.
    All content lives in js/data.js (window.SITE). */
 (() => {
   const S = window.SITE;
@@ -21,6 +21,8 @@
   // per-project display: best real UI image, tab dot, card tint
   const DISPLAY = {
     'va-claims': { img: 'cover', dot: '#C8102E', kind: 'Healthcare SaaS', dark: true, plate: true },
+    'xinix-brand': { img: 'cover', dot: '#4F5BD5', kind: 'Brand & website', dark: true, plate: true },
+    'leroovi': { img: 'cover', dot: '#8B6CF6', kind: 'Kids AI app', dark: true, plate: true },
     'hudo': { img: '1', dot: '#7C5CFF', kind: 'Social app', dark: true },
     'hostelbook': { img: 'cover', dot: '#141414', kind: 'Pitch deck', dark: true, plate: true },
     'provelopers': { img: 'cover', dot: '#7B3FF2', kind: 'Agency website', dark: true, plate: true },
@@ -36,17 +38,17 @@
     'team-pursuit': { img: '4', dot: '#D4A017', kind: 'Brand kit' }
   };
   const CATS = {
-    'va-claims': ['Mobile', 'Web app'], 'hudo': ['Mobile'], 'hostelbook': ['Pitch deck'], 'provelopers': ['Website', 'Branding'],
+    'va-claims': ['Mobile', 'Web app'], 'hudo': ['Mobile'], 'xinix-brand': ['Branding', 'Website', 'Social media'], 'leroovi': ['Mobile', 'Web app', 'Website'], 'hostelbook': ['Pitch deck'], 'provelopers': ['Website', 'Branding'],
     'misty-angelique': ['Branding'], 'edkasa': ['Mobile'], 'roadtronic': ['Web app', 'Mobile'], 'firmly-ai': ['Web app'],
-    'painhunting': ['Website'], 'mantaq': ['Branding', 'Website'], 'irc-chat': ['Mobile'], 'nuraak-gulf': ['Branding'],
-    'hkdse-cny': ['Print'], 'team-pursuit': ['Branding']
+    'painhunting': ['Website'], 'mantaq': ['Branding', 'Website', 'Social media'], 'irc-chat': ['Mobile'], 'nuraak-gulf': ['Branding'],
+    'hkdse-cny': ['Print'], 'team-pursuit': ['Branding', 'Social media']
   };
   const shot = p => { const d = DISPLAY[p.slug] || {}; return d.img && d.img !== 'cover' ? p.images[+d.img - 1] : p.cover; };
   const idx = p => S.projects.indexOf(p) + 1;
 
   /* ───────── Cover + showcase tabs ───────── */
   $('#heroStatus').textContent = S.availability;
-  const SHOW = ['va-claims', 'hostelbook', 'provelopers', 'misty-angelique'].map(s => S.projects.find(p => p.slug === s));
+  const SHOW = ['va-claims', 'xinix-brand', 'leroovi', 'provelopers'].map(s => S.projects.find(p => p.slug === s));
   let cur = 0;
   $('#tabs').innerHTML = SHOW.map((p, i) => `<button class="tab" role="tab" type="button" aria-selected="${!i}" data-i="${i}"><i style="background:${DISPLAY[p.slug].dot}"></i>${esc(p.name)}</button>`).join('');
   $('#stage').innerHTML = `
@@ -73,14 +75,14 @@
 
   /* ───────── Hello ───────── */
   const c = S.contact;
-  $('#aboutCopy').innerHTML = `<p>I'm a <strong>product designer</strong> with 4 years of design experience across B2B SaaS, web and mobile apps, for clients in the US, UK and Pakistan.</p><p>I've shipped apps to the App Store and Google Play, built brand identities and design systems from scratch, and redesigned websites to turn visitors into leads. I care about clarity, including for low-literacy and non-technical users, and I hand off Figma files engineers enjoy.</p>`;
+  $('#aboutCopy').innerHTML = `<p>I'm a <strong>UI/UX and visual designer</strong> with 4 years of design experience across B2B SaaS, web and mobile apps, for clients in the US, UK and Pakistan.</p><p>I've shipped apps to the App Store and Google Play, built brand identities and design systems from scratch, and redesigned websites to turn visitors into leads. I care about clarity, including for low-literacy and non-technical users, and I hand off Figma files engineers enjoy.</p>`;
   $('#contactLine').innerHTML = [
     [c.email, 'mailto:' + c.email], ['LinkedIn', c.linkedin], ['Behance', c.behance], [c.phone, 'https://wa.me/' + c.phone.replace(/\D/g, '')]
   ].map(([t, h]) => `<li><a class="btn btn-white" href="${h}" ${h.startsWith('http') ? 'target="_blank" rel="noopener"' : ''}>${esc(t)}</a></li>`).join('');
   $('#stats').innerHTML = S.stats.map(s => `<div class="reveal"><dt>${esc(s.label)}</dt><dd>${esc(s.num)}</dd></div>`).join('');
 
   /* ───────── Contents index ───────── */
-  const filters = ['All', 'Mobile', 'Web app', 'Website', 'Branding', 'Pitch deck', 'Print'];
+  const filters = ['All', 'Mobile', 'Web app', 'Website', 'Branding', 'Social media', 'Pitch deck', 'Print'];
   $('#filters').innerHTML = filters.map((f, i) => {
     const n = f === 'All' ? S.projects.length : S.projects.filter(p => (CATS[p.slug] || []).includes(f)).length;
     return `<button role="tab" type="button" aria-selected="${!i}" data-filter="${f}">${f}<span class="n">${n}</span></button>`;
@@ -110,7 +112,7 @@
   }).join('');
 
   /* ───────── What I do ───────── */
-  const W = ['Product design', 'UI/UX', 'AI-assisted workflows', 'Web design', 'Mobile apps', 'Design systems', 'Brand identity', 'Prototyping', 'User research'];
+  const W = ['UI/UX design', 'Visual design', 'Social media design', 'AI-assisted workflows', 'Web design', 'Mobile apps', 'Design systems', 'Brand identity', 'Prototyping', 'User research'];
   $('#words').innerHTML = [...W, ...W].map((w, i) => `<li${i >= W.length ? ' aria-hidden="true"' : ''}>${w}</li>`).join('');
   const sIcons = [I.layout, I.globe, I.grid, I.pen];
   $('#services').innerHTML = S.services.map((s, i) => `<div class="service reveal">${icon(sIcons[i])}<div><b>${esc(s.title)}</b><p>${esc(s.items.join(', '))}</p></div></div>`).join('');
@@ -137,7 +139,7 @@
   $('#mailBtn').href = 'mailto:' + c.email;
   $('#year').textContent = new Date().getFullYear();
   $('#footCols').innerHTML = `
-    <div class="brand"><b>Muhammad Manan</b><p>Product designer for SaaS, web and mobile apps. Based in Lahore, working remotely.</p></div>
+    <div class="brand"><b>Muhammad Manan</b><p>UI/UX and visual designer for apps, websites, brands and social media. Based in Lahore, working remotely.</p></div>
     <div><h4>Work</h4><ul>${S.projects.slice(0, 5).map(p => `<li><a href="#/work/${p.slug}">${esc(p.name)}</a></li>`).join('')}</ul></div>
     <div><h4>Portfolio</h4><ul><li><a href="#about">About</a></li><li><a href="#contents">Contents</a></li><li><a href="#experience">Resume</a></li><li><a href="${S.resume}" target="_blank" rel="noopener">Resume PDF</a></li></ul></div>
     <div><h4>Connect</h4><ul><li><a href="mailto:${c.email}">Email</a></li><li><a href="${c.linkedin}" target="_blank" rel="noopener">LinkedIn</a></li><li><a href="${c.behance}" target="_blank" rel="noopener">Behance</a></li><li><a href="${c.github}" target="_blank" rel="noopener">GitHub</a></li></ul></div>`;
@@ -161,7 +163,7 @@
         <div><dt>Industry</dt><dd>${esc(p.industry)}</dd></div>
         <div><dt>Timeline</dt><dd>${esc(p.duration)}</dd></div>
         <div><dt>Year</dt><dd>${esc(p.year)}</dd></div>
-        <div><dt>Role</dt><dd>Product and UI/UX designer</dd></div>
+        <div><dt>Role</dt><dd>UI/UX & visual designer</dd></div>
       </dl>
       <figure class="cs-cover ${DISPLAY[p.slug].plate ? 'plate' : ''}" style="background:${DISPLAY[p.slug].dark ? (p.tint || '#1B1D22') : p.tint}"><img src="${im.src}" width="${im.w}" height="${im.h}" alt="${esc(p.name)} screens"></figure>
       <section class="cs-sec reveal"><h2>The problem</h2><p class="lead">${esc(clip(p.problem, 240))}</p></section>
@@ -179,7 +181,7 @@
     if (!open) lastFocus = document.activeElement;
     open = p;
     caseBody.innerHTML = caseHTML(p); caseBody.scrollTop = 0;
-    $('#casePath').textContent = `Portfolio 2026 / ${pad(idx(p))} ${p.name}`;
+    $('#casePath').textContent = `Portfolio 2027 / ${pad(idx(p))} ${p.name}`;
     observe(caseBody); wire(caseBody);
     $$('[data-lb]', caseBody).forEach(b => b.addEventListener('click', () => openLB(p, +b.dataset.lb)));
     caseEl.hidden = false; document.body.style.overflow = 'hidden';
@@ -193,7 +195,7 @@
     caseEl.classList.remove('open'); document.body.style.overflow = '';
     setTimeout(() => { if (!open) caseEl.hidden = true; }, reduce ? 0 : 420);
     if (push) history.pushState(null, '', '#contents');
-    document.title = 'Muhammad Manan · Product Designer';
+    document.title = 'Muhammad Manan · UI/UX & Visual Designer';
     lastFocus?.focus?.({ preventScroll: true });
   }
   $('[data-close-case]').addEventListener('click', () => closeCase());

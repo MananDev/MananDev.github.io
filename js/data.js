@@ -1,11 +1,11 @@
 /* All site content lives here. Edit freely. */
 window.SITE = {
  "name": "Muhammad Manan",
- "role": "Product Designer",
- "roleLong": "Product Designer (UI/UX)",
+ "role": "UI/UX & Visual Designer",
+ "roleLong": "UI/UX & Visual Designer",
  "location": "Lahore, Pakistan",
- "availability": "Open to Product Design roles · Remote",
- "intro": "I design B2B SaaS, web and mobile products that feel simple, from research and flows to polished UI and developer-ready handoff.",
+ "availability": "Open to UI/UX & Visual Design roles · Remote",
+ "intro": "I design SaaS, web and mobile products, brands and social media content that feel simple and look sharp, from research and flows to polished UI and developer-ready handoff.",
  "photo": "assets/img/profile.webp",
  "resume": "assets/docs/Muhammad-Manan-Resume.pdf",
  "contact": {
@@ -15,7 +15,7 @@ window.SITE = {
   "behance": "https://www.behance.net/its_manan7175",
   "github": "https://github.com/MananDev"
  },
- "about": "I'm a Product Designer with 4 years of design experience across B2B SaaS, web and mobile apps for clients in the US, UK and Pakistan. I've shipped products to the App Store and Google Play, built brand identities and design systems from scratch, and redesigned websites to turn visitors into leads. I care about clarity: designing for real people, including low-literacy and non-technical users, and handing off Figma files engineers actually enjoy.",
+ "about": "I'm a UI/UX and Visual Designer with 4 years of design experience across B2B SaaS, web and mobile apps for clients in the US, UK and Pakistan. I've shipped products to the App Store and Google Play, built brand identities and design systems from scratch, and redesigned websites to turn visitors into leads. I care about clarity: designing for real people, including low-literacy and non-technical users, and handing off Figma files engineers actually enjoy.",
  "stats": [
   {
    "num": "4",
@@ -61,11 +61,11 @@ window.SITE = {
    ]
   },
   {
-   "title": "Brand identity",
+   "title": "Brand & social media",
    "items": [
     "Logo & visual identity",
-    "Brand guidelines",
-    "Social & print assets"
+    "Social media posts & campaigns",
+    "Brand guidelines & print"
    ]
   }
  ],
@@ -345,6 +345,159 @@ window.SITE = {
     {
      "title": "Streamlined Invites & Sharing",
      "text": "Completely simplified the flow for saving contacts in bulk and sending email invitations via a refined, one-tap UI. By applying consistent branding and polished templates to the outgoing emails, even non-users receiving an invite experience the platform's premium feel immediately."
+    }
+   ],
+   "links": {}
+  },
+  {
+   "slug": "xinix-brand",
+   "name": "Xinix",
+   "tagline": "Brand identity and website redesign for a UK telecom provider",
+   "summary": "A refreshed brand system and a redesigned multi-page website for Xinix, a UK provider of business VoIP, SIP trunking, Microsoft Teams calling, SIM-only plans and AI call handling, plus a full set of branded social share images.",
+   "tags": [
+    "Brand Identity",
+    "Website Redesign",
+    "Responsive Web",
+    "Social Media Design",
+    "Design System"
+   ],
+   "industry": "Telecom / Business VoIP (UK)",
+   "duration": "Brand, website and social",
+   "year": "2026",
+   "tint": "#12122C",
+   "problem": "Xinix sells a wide range of technical telecom products to UK businesses, from SIP trunking and Teams phone systems to SIM-only deals and wholesale SMS. Each product needed its own page that explains a complex service simply, compares plans clearly and drives sign-ups, while the whole site and its social presence had to feel like one recognisable brand.",
+   "challenges": [
+    {
+     "title": "Technical products, plain language",
+     "text": "Explaining SIP trunking, porting, channels and international rates to business buyers who are not telecom experts."
+    },
+    {
+     "title": "Many pages, one system",
+     "text": "Keeping more than a dozen product, pricing, country and event pages consistent across desktop, tablet and mobile."
+    },
+    {
+     "title": "Plans people can compare",
+     "text": "Showing tiers, monthly and annual pricing, add-ons and inclusions without overwhelming the page."
+    }
+   ],
+   "solutions": [
+    {
+     "title": "Brand marks and assets",
+     "text": "Logo variations for light and dark backgrounds and a favicon set, applied consistently across every touchpoint."
+    },
+    {
+     "title": "Modular product pages",
+     "text": "A reusable page structure (hero, trust ratings, plan cards, feature grid, how it works, FAQ, contact) designed in desktop, tablet and mobile sizes."
+    },
+    {
+     "title": "Social share images",
+     "text": "A branded meta image for every key page, so links shared on LinkedIn, X and WhatsApp look on-brand."
+    }
+   ],
+   "cover": {
+    "src": "assets/work/xinix-brand/cover.webp",
+    "w": 1600,
+    "h": 1200
+   },
+   "images": [
+    {
+     "src": "assets/work/xinix-brand/1.webp",
+     "w": 1600,
+     "h": 1200
+    },
+    {
+     "src": "assets/work/xinix-brand/2.webp",
+     "w": 1600,
+     "h": 1200
+    },
+    {
+     "src": "assets/work/xinix-brand/3.webp",
+     "w": 1600,
+     "h": 1200
+    },
+    {
+     "src": "assets/work/xinix-brand/4.webp",
+     "w": 1600,
+     "h": 1200
+    },
+    {
+     "src": "assets/work/xinix-brand/5.webp",
+     "w": 1600,
+     "h": 1200
+    }
+   ],
+   "links": {}
+  },
+  {
+   "slug": "leroovi",
+   "name": "Leroovi",
+   "tagline": "AI bedtime stories made from your child's day",
+   "summary": "A family app where a parent shares one moment from the day, Leroovi writes a short, calm bedtime story, a grown-up approves every word, and it is narrated in a family voice with read-along text. Designed end to end: parent app, child mode, admin console and website.",
+   "tags": [
+    "Mobile App",
+    "AI Product",
+    "Kids & Family",
+    "Design System",
+    "Accessibility"
+   ],
+   "industry": "Kids & Family / AI Storytelling",
+   "duration": "App, admin console and website",
+   "year": "2026",
+   "tint": "#241B3D",
+   "problem": "Parents want calm, personal bedtime stories, but AI-generated content for young children has to be safe, private and fully under adult control. Leroovi needed a product that feels magical for children, trustworthy for parents, and manageable for the team running it behind the scenes.",
+   "challenges": [
+    {
+     "title": "Safe by design",
+     "text": "Every story, voice and setting had to stay under a grown-up's control, with no way for a child to wander out of the experience."
+    },
+    {
+     "title": "Calm for bedtime",
+     "text": "Interfaces for sleepy children aged 2 to 10, with dim visuals, big targets, reduced-motion versions and no progress pressure for the youngest."
+    },
+    {
+     "title": "Three products, one language",
+     "text": "A parent app, a child mode and a web admin console that all share one design system in light and dark themes."
+    }
+   ],
+   "solutions": [
+    {
+     "title": "Approve-every-word flow",
+     "text": "Parents share a moment, review the generated story and approve it before it reaches the child shelf."
+    },
+    {
+     "title": "Child mode",
+     "text": "A locked story shelf, a simple player with read-along text, a sleep timer, and a protected exit that only a grown-up can open."
+    },
+    {
+     "title": "System, states and web",
+     "text": "A token-based design system in light and dark, error, offline and loading states for every screen, an admin operations console, and a marketing site with pricing, blog and help pages."
+    }
+   ],
+   "cover": {
+    "src": "assets/work/leroovi/cover.webp",
+    "w": 1600,
+    "h": 1200
+   },
+   "images": [
+    {
+     "src": "assets/work/leroovi/1.webp",
+     "w": 1600,
+     "h": 1200
+    },
+    {
+     "src": "assets/work/leroovi/2.webp",
+     "w": 1600,
+     "h": 1200
+    },
+    {
+     "src": "assets/work/leroovi/3.webp",
+     "w": 1600,
+     "h": 1200
+    },
+    {
+     "src": "assets/work/leroovi/4.webp",
+     "w": 1600,
+     "h": 1200
     }
    ],
    "links": {}
