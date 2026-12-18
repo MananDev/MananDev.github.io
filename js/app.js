@@ -121,7 +121,7 @@
   $('#xp').innerHTML = `
     <div class="reveal"><h3>Education</h3>${S.education.map(e => item(e.title, e.org, e.dates, e.note)).join('')}
       <h3 style="margin-top:40px">Community</h3>${S.community.map(e => item(e.title, e.org, e.dates, e.note)).join('')}</div>
-    <div class="reveal"><h3>Experience</h3>${S.experience.map(x => `<div class="r-item ${/Present/.test(x.dates) ? 'now' : ''}"><b>${esc(x.company)}</b><div class="meta"><span>${esc(x.role)} · ${esc(x.type)}</span><time>${esc(x.dates.replace(' — ', ' – '))}</time></div><ul>${x.points.slice(0, 2).map(p => `<li>${esc(p)}</li>`).join('')}</ul></div>`).join('')}</div>
+    <div class="reveal"><h3>Experience</h3>${S.experience.map(x => `<div class="r-item xp ${/Present/.test(x.dates) ? 'now' : ''}"><div class="r-head">${x.logo ? `<span class="logo-tile" title="${esc(x.company)}"><img src="${x.logo}" alt="${esc(x.company)}" style="height:${x.logoH || 26}px" loading="lazy"></span>` : `<b>${esc(x.company)}</b>`}${/Present/.test(x.dates) ? '<span class="now-tag">Current</span>' : ''}<time>${esc(x.dates.replace(' — ', ' – '))}</time></div><div class="meta"><span>${esc(x.role)} · ${esc(x.type)}</span></div><ul>${x.points.slice(0, 2).map(p => `<li>${esc(p)}</li>`).join('')}</ul></div>`).join('')}</div>
     <div class="reveal"><h3>Achievements</h3>${S.awards.map(a => item(a.title, a.org, a.dates, a.note)).join('')}
       ${item('Top Rated Visual Designer', 'Upwork', '2020 – 2022', 'Brand, illustration and visual design for international clients')}
       ${item('App Store and Google Play launches', 'HUDO, VACME, HostelBook, VA Claims Made Easy', '2025', '')}</div>`;

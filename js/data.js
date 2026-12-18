@@ -117,12 +117,13 @@ window.SITE = {
    "role": "Visual Designer",
    "type": "Contract · Remote (UK)",
    "dates": "Jul 2026 — Present",
-   "logo": "",
+   "logo": "assets/img/logos/xinix.svg",
    "points": [
     "Design visual assets and UI screens for web and mobile products, translating briefs into clean, on-brand interfaces.",
     "Refine user flows with the UK-based product and development teams and deliver developer-ready Figma files.",
     "Contribute to the visual identity and design system across digital touchpoints."
-   ]
+   ],
+   "logoH": 30
   },
   {
    "company": "Provelopers",
@@ -134,7 +135,8 @@ window.SITE = {
     "Rebuilt the company's brand identity from scratch, positioning it as a credible tech partner for international clients.",
     "Redesigned the website with a conversion-focused layout and clearer information architecture to drive qualified leads.",
     "Own end-to-end mobile app design for international clients, from user flows to high-fidelity UI and prototypes."
-   ]
+   ],
+   "logoH": 28
   },
   {
    "company": "Mantaq Co.",
@@ -146,7 +148,8 @@ window.SITE = {
     "Built the corporate visual identity and brand guidelines from the ground up.",
     "Led UI/UX for multiple products, including the App Store / Google Play launch of HUDO, VACME and HostelBook.",
     "Designed and launched 4+ websites; ran digital marketing as a one-person team."
-   ]
+   ],
+   "logoH": 30
   },
   {
    "company": "OneByte",
@@ -158,17 +161,19 @@ window.SITE = {
     "Designed web and mobile screens for the Roadtronic fleet platform and the Edkasa ed-tech app.",
     "Conducted user research to simplify UX for low-literacy and non-technical users.",
     "Built the Roadtronic owner web app in Bubble.io and Firebase with live Google Maps tracking."
-   ]
+   ],
+   "logoH": 24
   },
   {
    "company": "Upwork",
    "role": "Top Rated Visual Designer",
    "type": "Freelance",
    "dates": "Nov 2020 — Nov 2022",
-   "logo": "",
+   "logo": "assets/img/logos/upwork.svg",
    "points": [
     "Delivered brand, illustration and visual design work for international clients with a Top Rated status."
-   ]
+   ],
+   "logoH": 26
   }
  ],
  "education": [
