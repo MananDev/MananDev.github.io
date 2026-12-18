@@ -1,4 +1,4 @@
-/* Muhammad Manan · Portfolio 2026 — creative layer.
+/* Muhammad Manan · Portfolio 2027 — creative layer.
    1. Hero letters gain weight near the cursor (Inter variable axis)
    2. A Figma-style dot grid behind the cover that parts around the cursor
    3. Page colour follows the brand of the project in view

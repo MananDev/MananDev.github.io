@@ -1,6 +1,6 @@
-# Muhammad Manan · Portfolio 2026
+# Muhammad Manan · Portfolio 2027
 
-Product designer portfolio. Static site, no build step.
+UI/UX and visual design portfolio. Static site, no build step.
 
 Design: Behance-style portfolio structure (cover, hello, numbered contents, featured case studies, what I do, resume, recommendations) using an ElevenLabs-inspired UI system: off-white page, warm grey panels, light display type, black and white pill buttons, hairline frame. One typeface: Inter (variable, self-hosted).
 
